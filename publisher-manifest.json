@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f2a53396d193af9e50045334",
+  "owner": "aftqbhbjs",
+  "repo": "page-d6750a09de426d59583f89e5",
+  "title": "锐速三角",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d6750a09de426d59583f89e5",
+      "a": "锐速三角",
+      "b": "机场官网线路发布页",
+      "entity": "锐速三角",
+      "brand": "锐速三角",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3e57be2d912d0115c23d2d81f76b76205abeccf70bebc97122f7889dbf0a3aa6",
+      "content": {
+        "primary_entity": "锐速三角",
+        "keyword1": "锐速三角",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端：Windows 与 macOS 常用 Clash Verge 或 V2rayN，Android 可选 v2rayNG，iOS 可选 Shadowrocket 或 Stash，路由器可按 OpenWrt 文档配置。",
+          "AI_CLIENTS_TITLE": "各平台客户端选择",
+          "AI_CLOSING_TEXT": "结合设备数量与月流量，从基础版、旗舰版、团队版中选定一档，再按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "按需选套餐并配置",
+          "AI_DESCRIPTION": "，锐速三角提供基础版、旗舰版与团队版三档方案，分别对应 100GB、300GB、1000GB 月流量与 3 台、5 台、20 台设备同时在线。旗舰版带 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版支持企业定制路由。按年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 3 台设备、月流量 100GB 以内的用户；旗舰版 300GB 流量加 IPLC 专线，适合游戏和流媒体需求；团队版 1000GB 与 20 台设备，适合多人共享或企业环境。",
+          "AI_FAQ_ANSWER_2": "支持 3 台设备同时在线；旗舰版提升到 5 台；团队版最多 20 台，并可按企业需求定制路由，适合办公组网场景。",
+          "AI_FAQ_ANSWER_3": "月付按基础版 ¥15、旗舰版 ¥35、团队版 ¥85 计费；按年付分别为 ¥150、¥350、¥850，长期使用年付更划算。",
+          "AI_FAQ_ANSWER_4": "Windows 推荐 Clash Verge 或 V2rayN；macOS 可用 Clash Verge；Android 用 v2rayNG；iOS 用 Shadowrocket 或 Stash。按订阅链接导入配置后选择节点即可使用。",
+          "AI_FAQ_ANSWER_5": "基础版提供普通线路节点池，满足日常浏览；旗舰版加入 IPLC 专线，对游戏延迟和流媒体更友好；团队版使用 VIP 专属高带宽节点，并支持定制路由。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版分别适合怎样的使用场景？",
+          "AI_FAQ_QUESTION_2": "一个套餐可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "月付和年付的价格差别有多大？",
+          "AI_FAQ_QUESTION_4": "不同系统该用哪个客户端导入订阅？",
+          "AI_FAQ_QUESTION_5": "线路节点在三个套餐中有什么不同？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从设备数量、月流量到线路类型，锐速三角的三档方案覆盖个人到团队的不同需求。",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月含 100GB 流量与 3 台设备；旗舰版 ¥35/月含 300GB 与 5 台设备；团队版 ¥85/月含 1000GB 与 20 台设备。",
+          "AI_FEATURE_TEXT_2": "Windows、macOS、Android、iOS 与路由器均可按对应客户端文档导入订阅，旗舰版与团队版线路更适合游戏和流媒体场景。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期稳定使用。",
+          "AI_FEATURE_TITLE_1": "三档套餐按量选择",
+          "AI_FEATURE_TITLE_2": "多设备客户端适配",
+          "AI_FEATURE_TITLE_3": "月付年付灵活切换",
+          "AI_GUIDE_INTRO": "先确定设备数量和月流量，再对照套餐权益，最后按客户端文档导入订阅完成配置。",
+          "AI_GUIDE_TITLE": "选套餐与配置步骤",
+          "AI_HERO_INTRO": "锐速三角面向海外网络加速场景，提供基础版、旗舰版与团队版三档订阅，覆盖 100GB 至 1000GB 月流量与 3 至 20 台设备，并针对游戏、流媒体和企业组网分别优化线路。",
+          "AI_HERO_SUBTITLE": "三档套餐，按设备与流量选",
+          "AI_HIGHLIGHT_1": "月流量 100GB 至 1000GB",
+          "AI_HIGHLIGHT_2": "同时在线设备 3 至 20 台",
+          "AI_HIGHLIGHT_3": "IPLC 专线与专属高带宽节点",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别为 ¥150、¥350、¥850。可按设备数和流量在对比后选定一档。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确认常用设备数量和每月大致流量，再对照基础版、旗舰版、团队版的权益差异。",
+          "AI_STEP_TEXT_2": "查看所选套餐是否满足流媒体、游戏或企业组网等要求，确认设备台数与线路类型匹配。",
+          "AI_STEP_TEXT_3": "根据设备系统选择客户端，按对应文档导入订阅链接并选择节点，完成连接配置。",
+          "AI_STEP_TITLE_1": "明确使用需求",
+          "AI_STEP_TITLE_2": "核对套餐适配",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "锐速三角套餐速览"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "diy126.cn",
+    "host": "diy126.cn"
+  },
+  "file_hashes": {
+    "index.html": "ce11202b473c303a3a7e65052425c548f98e7322deb034842131b7098aa7794c",
+    "sitemap.xml": "c7b72f810152197ee97bc0e03616312396cefa4b3fcfb8b254167bb2add7126f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a8485bc8d50455fa22aec3a61725c95994c21d5f4db718884a72a077fc795065",
+    "robots.txt": "57dd92c77b623856e1261a7733c70fb79a8a19bc248adac4a9d2d30735cf56c9",
+    "c691297b7d8eb551105c44d394897003.txt": "fef17aeb44982fa8b81f0ea0a2d9e988e075ede896884c249044cb4d95a6ae9b"
+  },
+  "revision": "3e293dc0919164512fbf3755a67e35234d778c727f1a4f4150df79c6f9116659"
+}
